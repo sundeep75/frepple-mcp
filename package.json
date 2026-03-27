@@ -1,0 +1,22 @@
+{
+  "name": "agenticshop",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "frepple-mcp.js",
+  "scripts": {
+    "start": "node server-http.js",
+    "start:mcp": "node frepple-mcp.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "frepple:smoke": "node frepple-smoke.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "zod": "^4.3.6"
+  }
+}
